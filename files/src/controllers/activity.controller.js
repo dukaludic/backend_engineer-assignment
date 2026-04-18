@@ -19,6 +19,14 @@ const getActivityScore = async (req, res) => {
     return res.status(400).json({ error: "lat and lon must be numbers" });
   }
 
+  if (latNum < -90 || latNum > 90) {
+    return res.status(400).json({ error: "lat must be between -90 and 90" });
+  }
+
+  if (lonNum < -180 || lonNum > 180) {
+    return res.status(400).json({ error: "lon must be between -180 and 180" });
+  }
+
   try {
     const data = await getScore(latNum, lonNum, userId);
     return res.json(data);
