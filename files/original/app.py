@@ -10,7 +10,7 @@ ANALYTICS_API_KEY = "sk_live_RoundsPlatform2024xYz"
 ANALYTICS_ENDPOINT = "https://httpbin.org/post"
 
 # Database path
-DB_PATH = "skypulse.db"
+DB_PATH = "../../skypulse.db"
 
 def get_db():
     conn = sqlite3.connect(DB_PATH)

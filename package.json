@@ -1,0 +1,24 @@
+{
+  "name": "skypulse",
+  "version": "0.1.0",
+  "description": "SkyPulse backend - outdoor activity score API",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node ./files/src/app.js",
+    "dev": "node --watch ./files/src/app.js"
+  },
+  "keywords": [
+    "weather",
+    "outdoor",
+    "activity",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  }
+}
