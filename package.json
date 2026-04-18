@@ -5,10 +5,10 @@
   "main": "app.js",
   "type": "commonjs",
   "scripts": {
-    "start": "node ./files/src/app.js",
-    "dev": "node --watch ./files/src/app.js",
+    "start": "node ./src/app.js",
+    "dev": "node --watch ./src/app.js",
     "test": "node ./tests/contract.test.js",
-    "seed": "python3 ./files/original/seed_db.py",
+    "seed": "python3 ./original/seed_db.py",
     "bootstrap": "npm run seed && npm start"
   },
   "keywords": [

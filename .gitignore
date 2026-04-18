@@ -1,2 +1,9 @@
 skypulse.db
 node_modules
+ssh_key.pub
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+crash.log
