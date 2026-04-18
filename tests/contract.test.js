@@ -1,6 +1,6 @@
 require('dotenv').config({quiet: true});
 
-const BASE = process.env.BASE_URL
+const BASE = `http://${process.env.HOST}:${process.env.PORT}`
 
 async function testActivityScore() {
   const res = await fetch(`${BASE}/api/v1/activity-score?lat=40.71&lon=-74.01`);
