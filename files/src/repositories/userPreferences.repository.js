@@ -17,10 +17,11 @@ const getUserPreferences = (locationId) => {
   });
 };
 
-const getAllLocations = () => {
+const getAllLocations = (limit, offset) => {
   return new Promise((resolve, reject) => {
     db.all(
-      "SELECT DISTINCT location_id FROM user_preferences LIMIT 100",
+      "SELECT DISTINCT location_id FROM user_preferences LIMIT ? OFFSET ?",
+      [limit, offset],
       (err, rows) => {
         if (err) return reject(err);
         resolve((rows || []).map((row) => row.location_id));

@@ -84,6 +84,11 @@ def main():
         )
     """)
 
+    cursor.execute("""
+        CREATE INDEX IF NOT EXISTS idx_user_preferences_location_id
+        ON user_preferences(location_id)
+    """)
+
     # Clear existing data
     cursor.execute("DELETE FROM user_preferences")
 
