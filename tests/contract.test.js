@@ -1,4 +1,4 @@
-const BASE = `http://0.0.0.0:3000`; // Or change to droplet URL to test live instance
+const BASE = `http://209.38.230.224:3000`; // Or change to droplet URL to test live instance
 
 async function testActivityScore() {
   const res = await fetch(`${BASE}/api/v1/activity-score?lat=40.71&lon=-74.01`);

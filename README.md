@@ -12,7 +12,52 @@ This repository contains a Node.js API and Terraform configuration for deploying
 - A DigitalOcean account and API token
 - An SSH key pair (`ssh_key.pub` and `ssh_key`) in the `terraform/` folder
 
-## Setup
+## Local Development
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Seed the database and start the app in one command:
+
+   ```bash
+   npm run bootstrap
+   ```
+
+   Or run them separately:
+
+   ```bash
+   npm run seed
+   npm start
+   ```
+
+3. For development with watch mode:
+
+   ```bash
+   npm run dev
+   ```
+
+   Alternatively, run with Docker Compose:
+
+   ```bash
+   docker compose up
+   ```
+
+4. Test the local API by updating `tests/contract.test.js` with the local server URL:
+
+   ```javascript
+   const BASE = `http://localhost:3000`;
+   ```
+
+5. Run tests:
+
+   ```bash
+   npm run test
+   ```
+
+## Setup Cloud
 
 1. Copy your SSH public key into the Terraform folder:
 
@@ -73,7 +118,7 @@ This repository contains a Node.js API and Terraform configuration for deploying
    docker compose up -d
    ```
 
-## Local Development
+## Testing Digital Ocean instance with local tests
 
 1. The contract test file uses Node's built-in runtime and does not require installing extra dependencies.
 
@@ -83,6 +128,12 @@ This repository contains a Node.js API and Terraform configuration for deploying
 
    ```bash
    npm run test
+   ```
+
+4. After checking run:
+
+   ```bash
+   terraform destroy
    ```
 
 ## Notes
