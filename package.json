@@ -7,7 +7,9 @@
   "scripts": {
     "start": "node ./files/src/app.js",
     "dev": "node --watch ./files/src/app.js",
-    "test": "node ./tests/contract.test.js"
+    "test": "node ./tests/contract.test.js",
+    "seed": "python3 ./files/original/seed_db.py",
+    "bootstrap": "npm run seed && npm start"
   },
   "keywords": [
     "weather",
@@ -19,7 +21,6 @@
   "license": "ISC",
   "dependencies": {
     "dotenv": "^17.4.2",
-    "express": "^4.18.2",
-    "sqlite3": "^5.1.6"
+    "express": "^4.18.2"
   }
 }
