@@ -2,10 +2,10 @@ const {
   getUserPreferences,
 } = require("../repositories/userPreferences.repository");
 
-const { getAirQuality } = require("./airQuality.service");
+const { getAirQuality } = require("./3rdParty/airQuality.service");
 const { calculateOutdoorScore } = require("./score.service");
-const { getWeather } = require("./weather.service");
-const { saveStatistics } = require("./analytics.service");
+const { getWeather } = require("./3rdParty/weather.service");
+const { saveStatistics } = require("./3rdParty/analytics.service");
 
 const getScore = async (latNum, lonNum, userId) => {
   const [weather, airQuality, preferences] = await Promise.all([
