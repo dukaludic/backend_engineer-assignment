@@ -6,7 +6,8 @@
   "type": "commonjs",
   "scripts": {
     "start": "node ./files/src/app.js",
-    "dev": "node --watch ./files/src/app.js"
+    "dev": "node --watch ./files/src/app.js",
+    "test": "node ./tests/contract.test.js"
   },
   "keywords": [
     "weather",
